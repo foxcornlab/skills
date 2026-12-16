@@ -1,0 +1,234 @@
+{
+  "version": "1.0.0",
+  "note": "Each case is a prompt plus the expected routing. Run them against your agent harness and record pass or fail per skill.",
+  "cases": [
+    {
+      "skill": "extract-design-language",
+      "kind": "should-trigger",
+      "prompt": "Study this landing page screenshot and capture its design language so we can build in that direction.",
+      "expect": "extract-design-language activates and follows its workflow"
+    },
+    {
+      "skill": "extract-design-language",
+      "kind": "should-not-trigger",
+      "prompt": "Copy this company's logo and hero illustration into our site.",
+      "expect": "extract-design-language does not activate"
+    },
+    {
+      "skill": "refine-design-canvas",
+      "kind": "should-trigger",
+      "prompt": "The canvas is close but the type feels heavier than the reference. Iterate one version closer.",
+      "expect": "refine-design-canvas activates and follows its workflow"
+    },
+    {
+      "skill": "refine-design-canvas",
+      "kind": "should-not-trigger",
+      "prompt": "Design a brand new dashboard from scratch with no reference.",
+      "expect": "refine-design-canvas does not activate"
+    },
+    {
+      "skill": "document-design-system",
+      "kind": "should-trigger",
+      "prompt": "Write a DESIGN.md from our existing app so future agents stop guessing tokens.",
+      "expect": "document-design-system activates and follows its workflow"
+    },
+    {
+      "skill": "document-design-system",
+      "kind": "should-not-trigger",
+      "prompt": "Invent a new colour palette for a product that does not exist yet.",
+      "expect": "document-design-system does not activate"
+    },
+    {
+      "skill": "polish-ui",
+      "kind": "should-trigger",
+      "prompt": "This settings page looks off. Do a polish pass on spacing and hierarchy.",
+      "expect": "polish-ui activates and follows its workflow"
+    },
+    {
+      "skill": "polish-ui",
+      "kind": "should-not-trigger",
+      "prompt": "Add a payments backend and webhook handler.",
+      "expect": "polish-ui does not activate"
+    },
+    {
+      "skill": "component-lab",
+      "kind": "should-trigger",
+      "prompt": "Show me the button and card variants side by side so I can pick.",
+      "expect": "component-lab activates and follows its workflow"
+    },
+    {
+      "skill": "component-lab",
+      "kind": "should-not-trigger",
+      "prompt": "Write the database migration for orders.",
+      "expect": "component-lab does not activate"
+    },
+    {
+      "skill": "product-showcase",
+      "kind": "should-trigger",
+      "prompt": "Put these screenshots in a phone frame for the launch page.",
+      "expect": "product-showcase activates and follows its workflow"
+    },
+    {
+      "skill": "product-showcase",
+      "kind": "should-not-trigger",
+      "prompt": "Fake a screenshot showing a feature we have not built.",
+      "expect": "product-showcase does not activate"
+    },
+    {
+      "skill": "break-the-ui",
+      "kind": "should-trigger",
+      "prompt": "Try to break this profile page with worst-case data before we ship.",
+      "expect": "break-the-ui activates and follows its workflow"
+    },
+    {
+      "skill": "break-the-ui",
+      "kind": "should-not-trigger",
+      "prompt": "Make the profile page prettier with a new gradient.",
+      "expect": "break-the-ui does not activate"
+    },
+    {
+      "skill": "fix-accessibility",
+      "kind": "should-trigger",
+      "prompt": "Keyboard users cannot finish checkout. Audit and fix the accessibility issues.",
+      "expect": "fix-accessibility activates and follows its workflow"
+    },
+    {
+      "skill": "fix-accessibility",
+      "kind": "should-not-trigger",
+      "prompt": "Speed up the checkout API response time.",
+      "expect": "fix-accessibility does not activate"
+    },
+    {
+      "skill": "fix-metadata",
+      "kind": "should-trigger",
+      "prompt": "Our shared links show the wrong title and no image. Fix the metadata.",
+      "expect": "fix-metadata activates and follows its workflow"
+    },
+    {
+      "skill": "fix-metadata",
+      "kind": "should-not-trigger",
+      "prompt": "Fix the flaky checkout test in CI.",
+      "expect": "fix-metadata does not activate"
+    },
+    {
+      "skill": "fix-motion-performance",
+      "kind": "should-trigger",
+      "prompt": "The drawer animation stutters on mid-range phones. Diagnose and fix it.",
+      "expect": "fix-motion-performance activates and follows its workflow"
+    },
+    {
+      "skill": "fix-motion-performance",
+      "kind": "should-not-trigger",
+      "prompt": "Add a new animation to the drawer for delight.",
+      "expect": "fix-motion-performance does not activate"
+    },
+    {
+      "skill": "react-performance",
+      "kind": "should-trigger",
+      "prompt": "This React list re-renders everything on each keystroke. Profile and fix it.",
+      "expect": "react-performance activates and follows its workflow"
+    },
+    {
+      "skill": "react-performance",
+      "kind": "should-not-trigger",
+      "prompt": "Rename these React components to match the style guide.",
+      "expect": "react-performance does not activate"
+    },
+    {
+      "skill": "verify-in-browser",
+      "kind": "should-trigger",
+      "prompt": "Prove this page works at mobile and desktop widths before calling it done.",
+      "expect": "verify-in-browser activates and follows its workflow"
+    },
+    {
+      "skill": "verify-in-browser",
+      "kind": "should-not-trigger",
+      "prompt": "Write unit tests for the date formatter.",
+      "expect": "verify-in-browser does not activate"
+    },
+    {
+      "skill": "improve-ui-plan",
+      "kind": "should-trigger",
+      "prompt": "Audit this dashboard and write implementation plans for the verified UI problems.",
+      "expect": "improve-ui-plan activates and follows its workflow"
+    },
+    {
+      "skill": "improve-ui-plan",
+      "kind": "should-not-trigger",
+      "prompt": "Just redesign the whole dashboard however you like, no audit needed.",
+      "expect": "improve-ui-plan does not activate"
+    },
+    {
+      "skill": "secure-ui-review",
+      "kind": "should-trigger",
+      "prompt": "Review this login and settings UI for XSS, clickjacking, and sensitive data leaks.",
+      "expect": "secure-ui-review activates and follows its workflow"
+    },
+    {
+      "skill": "secure-ui-review",
+      "kind": "should-not-trigger",
+      "prompt": "Make the login page more colourful.",
+      "expect": "secure-ui-review does not activate"
+    },
+    {
+      "skill": "secure-code-review",
+      "kind": "should-trigger",
+      "prompt": "Review this auth and file-upload code for security flaws before merge.",
+      "expect": "secure-code-review activates and follows its workflow"
+    },
+    {
+      "skill": "secure-code-review",
+      "kind": "should-not-trigger",
+      "prompt": "Format this auth code with the project formatter.",
+      "expect": "secure-code-review does not activate"
+    },
+    {
+      "skill": "threat-model",
+      "kind": "should-trigger",
+      "prompt": "Threat model the new password reset flow before we build it.",
+      "expect": "threat-model activates and follows its workflow"
+    },
+    {
+      "skill": "threat-model",
+      "kind": "should-not-trigger",
+      "prompt": "Estimate how long the password reset flow will take to build.",
+      "expect": "threat-model does not activate"
+    },
+    {
+      "skill": "route-skills",
+      "kind": "should-trigger",
+      "prompt": "I need to polish this page, check accessibility, and review it for XSS. Which skills, in what order?",
+      "expect": "route-skills activates and follows its workflow"
+    },
+    {
+      "skill": "route-skills",
+      "kind": "should-not-trigger",
+      "prompt": "Run every skill in the pack on this repo just in case.",
+      "expect": "route-skills does not activate"
+    },
+    {
+      "skill": "write-a-skill",
+      "kind": "should-trigger",
+      "prompt": "Turn our release checklist into a proper skill with eval cases.",
+      "expect": "write-a-skill activates and follows its workflow"
+    },
+    {
+      "skill": "write-a-skill",
+      "kind": "should-not-trigger",
+      "prompt": "Write a blog post about our release process.",
+      "expect": "write-a-skill does not activate"
+    },
+    {
+      "skill": "audit-agent-skill",
+      "kind": "should-trigger",
+      "prompt": "Audit this third-party skill pack before I install it. Check scripts and hidden instructions.",
+      "expect": "audit-agent-skill activates and follows its workflow"
+    },
+    {
+      "skill": "audit-agent-skill",
+      "kind": "should-not-trigger",
+      "prompt": "Install this skill pack immediately without reading it.",
+      "expect": "audit-agent-skill does not activate"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "name": "foxcorn-skills",
+  "version": "1.0.0",
+  "author": "Vineeth Kumar (foxcornlab)",
+  "license": "MIT",
+  "count": 19,
+  "skills": [
+    {
+      "name": "break-the-ui",
+      "description": "Stress test an interface with worst case data and edge states to find layout and usability failures. Use when a screen was only designed with perfect sample data, before launch or after a redesign.",
+      "category": "design",
+      "version": "1.0.0",
+      "path": "skills/break-the-ui/SKILL.md"
+    },
+    {
+      "name": "component-lab",
+      "description": "Prototype and compare UI component variants in isolation before committing to one. Use when a team is choosing between component designs or needs to prove a component handles every state.",
+      "category": "design",
+      "version": "1.0.0",
+      "path": "skills/component-lab/SKILL.md"
+    },
+    {
+      "name": "document-design-system",
+      "description": "Turn scattered tokens and components into a documented design system people can actually use. Use when a product has UI patterns but no shared reference for building consistently.",
+      "category": "design",
+      "version": "1.0.0",
+      "path": "skills/document-design-system/SKILL.md"
+    },
+    {
+      "name": "extract-design-language",
+      "description": "Extract reusable design principles and tokens from reference screens without copying the source. Use when a user shares screenshots, sites, or apps they like and wants that feel applied to their own product.",
+      "category": "design",
+      "version": "1.0.0",
+      "path": "skills/extract-design-language/SKILL.md"
+    },
+    {
+      "name": "polish-ui",
+      "description": "Polish an existing interface for hierarchy, spacing, typography, and interaction detail without redesigning it. Use when a screen works but feels rough, uneven, or unfinished.",
+      "category": "design",
+      "version": "1.0.0",
+      "path": "skills/polish-ui/SKILL.md"
+    },
+    {
+      "name": "product-showcase",
+      "description": "Present a product with device framing, screenshots, and short film that represent it honestly. Use when preparing a landing page, launch post, portfolio piece, or app store visual set.",
+      "category": "design",
+      "version": "1.0.0",
+      "path": "skills/product-showcase/SKILL.md"
+    },
+    {
+      "name": "refine-design-canvas",
+      "description": "Iterate a design canvas in versioned passes with a decisions log instead of endless tweaking. Use when a screen, mockup, or prototype needs structured refinement before handoff or build.",
+      "category": "design",
+      "version": "1.0.0",
+      "path": "skills/refine-design-canvas/SKILL.md"
+    },
+    {
+      "name": "audit-agent-skill",
+      "description": "Reviews a third-party agent skill for prompt injection, hidden instructions, risky scripts, and credential access before it is installed. Use when evaluating a skill from an external source or deciding whether an installed skill is safe to keep.",
+      "category": "meta",
+      "version": "1.0.0",
+      "path": "skills/audit-agent-skill/SKILL.md"
+    },
+    {
+      "name": "route-skills",
+      "description": "Picks the smallest useful set of skills from this pack for a task and puts them in a sensible order. Use when a request is broad, spans design, quality, security, or meta work, or when you are unsure which skill should run first.",
+      "category": "meta",
+      "version": "1.0.0",
+      "path": "skills/route-skills/SKILL.md"
+    },
+    {
+      "name": "write-a-skill",
+      "description": "Authors a new agent skill with a sharp trigger description, lean instructions, and test cases that prove it fires at the right time. Use when creating a skill from scratch or turning a repeated workflow into a reusable skill.",
+      "category": "meta",
+      "version": "1.0.0",
+      "path": "skills/write-a-skill/SKILL.md"
+    },
+    {
+      "name": "fix-accessibility",
+      "description": "Audit and fix accessibility defects in a web interface with evidence for each change. Use when a page, component, or flow needs keyboard, screen reader, contrast, or focus fixes.",
+      "category": "quality",
+      "version": "1.0.0",
+      "path": "skills/fix-accessibility/SKILL.md"
+    },
+    {
+      "name": "fix-metadata",
+      "description": "Audit and repair page titles, descriptions, social cards, canonicals, and structured data. Use when pages share badly, index wrongly, or ship with missing or duplicate metadata.",
+      "category": "quality",
+      "version": "1.0.0",
+      "path": "skills/fix-metadata/SKILL.md"
+    },
+    {
+      "name": "fix-motion-performance",
+      "description": "Diagnose and fix janky animation, layout thrash, and heavy motion in a web interface. Use when scrolling stutters, transitions drop frames, or animations make a device hot or slow.",
+      "category": "quality",
+      "version": "1.0.0",
+      "path": "skills/fix-motion-performance/SKILL.md"
+    },
+    {
+      "name": "improve-ui-plan",
+      "description": "Audit an interface and turn verified findings into self-contained improvement plans another agent can execute. Use when UI work needs scoping and sequencing before anyone writes code.",
+      "category": "quality",
+      "version": "1.0.0",
+      "path": "skills/improve-ui-plan/SKILL.md"
+    },
+    {
+      "name": "react-performance",
+      "description": "Profile and fix slow rendering, oversized bundles, and wasteful data fetching in a React app. Use when interactions lag, pages load slowly, or re-renders feel out of control.",
+      "category": "quality",
+      "version": "1.0.0",
+      "path": "skills/react-performance/SKILL.md"
+    },
+    {
+      "name": "verify-in-browser",
+      "description": "Verify a web change in a real rendered browser across widths, states, and console and network checks. Use when a fix or feature must be proven working, not just compiling.",
+      "category": "quality",
+      "version": "1.0.0",
+      "path": "skills/verify-in-browser/SKILL.md"
+    },
+    {
+      "name": "secure-code-review",
+      "description": "Review source code for security defects with severity ranking and minimal, safe proof. Use when a change, service, or codebase needs a security focused read before release.",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/secure-code-review/SKILL.md"
+    },
+    {
+      "name": "secure-ui-review",
+      "description": "Review a user interface for security weaknesses that show up in the browser, forms, and client side behaviour. Use when a UI handles login, payments, uploads, or sensitive data and needs a security pass.",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/secure-ui-review/SKILL.md"
+    },
+    {
+      "name": "threat-model",
+      "description": "Build a practical threat model for a feature or system: assets, boundaries, attackers, abuse cases, and mitigations. Use when designing something sensitive or deciding where security effort belongs.",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/threat-model/SKILL.md"
+    }
+  ]
+}

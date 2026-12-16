@@ -1,0 +1,9 @@
+{
+  "name": "foxcorn-skills",
+  "description": "Design, quality, and security skills for coding agents. Build interfaces with taste, prove they work, and review them like an attacker would.",
+  "version": "1.0.0",
+  "author": { "name": "Vineeth Kumar" },
+  "repository": "https://github.com/foxcornlab/foxcorn-skills",
+  "license": "MIT",
+  "keywords": ["agent-skills", "design", "security", "accessibility", "ui"]
+}

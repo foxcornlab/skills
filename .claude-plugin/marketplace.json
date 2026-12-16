@@ -1,0 +1,11 @@
+{
+  "name": "foxcornlab",
+  "owner": { "name": "Vineeth Kumar" },
+  "plugins": [
+    {
+      "name": "foxcorn-skills",
+      "source": "./",
+      "description": "Design, quality, and security skills for coding agents."
+    }
+  ]
+}
