@@ -1,6 +1,6 @@
-![foxcorn-skills](assets/cover.webp)
+![skills](assets/cover.webp)
 
-# foxcorn-skills
+# skills
 
 `design` + `quality` + `security` skills for coding agents.
 
@@ -18,16 +18,16 @@ context, no vibes without a verification step.
 Any agent, one command:
 
 ```bash
-npx skills add foxcornlab/foxcorn-skills          # install the pack
-npx skills add foxcornlab/foxcorn-skills --list   # browse first
-npx skills add foxcornlab/foxcorn-skills --skill polish-ui
+npx skills add foxcornlab/skills          # install the pack
+npx skills add foxcornlab/skills --list   # browse first
+npx skills add foxcornlab/skills --skill polish-ui
 ```
 
 Claude Code, as a plugin:
 
 ```text
-/plugin marketplace add foxcornlab/foxcorn-skills
-/plugin install foxcorn-skills@foxcornlab
+/plugin marketplace add foxcornlab/skills
+/plugin install skills@foxcornlab
 ```
 
 Manual install, by copying `skills/` into your agent's skills directory:
