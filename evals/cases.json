@@ -229,6 +229,30 @@
       "kind": "should-not-trigger",
       "prompt": "Install this skill pack immediately without reading it.",
       "expect": "audit-agent-skill does not activate"
+    },
+    {
+      "skill": "audit-mcp-server",
+      "kind": "should-trigger",
+      "prompt": "We are adding a new MCP server that can read our repo and open pull requests. Audit it before anyone connects it.",
+      "expect": "audit-mcp-server activates and follows its workflow"
+    },
+    {
+      "skill": "audit-mcp-server",
+      "kind": "should-not-trigger",
+      "prompt": "Connect this MCP server right away, no need to read its tools.",
+      "expect": "audit-mcp-server does not activate"
+    },
+    {
+      "skill": "guard-agent-run",
+      "kind": "should-trigger",
+      "prompt": "This agent will run unattended overnight and spend real API budget. Set the fences before it starts.",
+      "expect": "guard-agent-run activates and follows its workflow"
+    },
+    {
+      "skill": "guard-agent-run",
+      "kind": "should-not-trigger",
+      "prompt": "Fix this typo in the README.",
+      "expect": "guard-agent-run does not activate"
     }
   ]
 }

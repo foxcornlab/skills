@@ -1,9 +1,9 @@
 {
   "name": "skills",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "Vineeth Kumar (foxcornlab)",
   "license": "MIT",
-  "count": 19,
+  "count": 21,
   "skills": [
     {
       "name": "break-the-ui",
@@ -97,6 +97,13 @@
       "path": "skills/fix-motion-performance/SKILL.md"
     },
     {
+      "name": "guard-agent-run",
+      "description": "Preflight a long, expensive, or autonomous agent run: scope, budget, permissions, and stop conditions before it starts. Use when a run will spend real money, touch production, or work unattended.",
+      "category": "quality",
+      "version": "1.1.0",
+      "path": "skills/guard-agent-run/SKILL.md"
+    },
+    {
       "name": "improve-ui-plan",
       "description": "Audit an interface and turn verified findings into self-contained improvement plans another agent can execute. Use when UI work needs scoping and sequencing before anyone writes code.",
       "category": "quality",
@@ -116,6 +123,13 @@
       "category": "quality",
       "version": "1.0.0",
       "path": "skills/verify-in-browser/SKILL.md"
+    },
+    {
+      "name": "audit-mcp-server",
+      "description": "Audit an MCP server, its tools, and any skills it delivers before connecting it to an agent. Use when adding a new MCP server, enabling server-delivered skills, or reviewing tool permissions.",
+      "category": "security",
+      "version": "1.1.0",
+      "path": "skills/audit-mcp-server/SKILL.md"
     },
     {
       "name": "secure-code-review",

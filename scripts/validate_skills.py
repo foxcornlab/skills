@@ -79,6 +79,15 @@ def validate(root: Path = ROOT) -> list[str]:
             errors.append(f"{rel}: duplicate skill name {name!r}")
         names[name] = path
 
+        # Only the six standard frontmatter fields, so every harness parses
+        # the same file the same way.
+        allowed = {"name", "description", "license", "compatibility",
+                   "metadata", "allowed-tools",
+                   "author", "version", "category"}
+        extra = set(fm) - allowed
+        if extra:
+            errors.append(f"{rel}: non-standard frontmatter fields {sorted(extra)}")
+
         desc = fm.get("description", "")
         if not (60 <= len(desc) <= 320):
             errors.append(f"{rel}: description length {len(desc)} outside 60-320")

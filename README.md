@@ -10,7 +10,7 @@ and never asks whether anyone can use the page. This pack runs all three
 lanes together, routes the smallest useful set for the task, and makes every
 skill prove its work before it calls anything done.
 
-19 skills. No scripts that phone home, no bulk-loading the whole pack into
+21 skills. No scripts that phone home, no bulk-loading the whole pack into
 context, no vibes without a verification step.
 
 ## Install
@@ -21,6 +21,13 @@ Any agent, one command:
 npx skills add foxcornlab/skills          # install the pack
 npx skills add foxcornlab/skills --list   # browse first
 npx skills add foxcornlab/skills --skill polish-ui
+```
+
+With the GitHub CLI, preview first and pin the release you audited:
+
+```bash
+gh skill preview foxcornlab/skills skills/polish-ui/SKILL.md@v1.1.0
+gh skill install foxcornlab/skills skills/polish-ui/SKILL.md --pin v1.1.0
 ```
 
 Claude Code, as a plugin:
@@ -39,6 +46,8 @@ Manual install, by copying `skills/` into your agent's skills directory:
 | Cursor | `.cursor/skills/` | `~/.cursor/skills/` |
 | OpenCode | `.opencode/skills/` | `~/.config/opencode/skills/` |
 | Copilot | `.github/skills/` | `~/.copilot/skills/` |
+| Kiro | `.kiro/skills/` or `.agents/skills/` | `~/.kiro/skills/` |
+| Antigravity | `.agents/skills/` | `~/.gemini/config/skills/` |
 
 Pin a release or commit when you install into a project you care about. A
 skill that changes under you is a dependency that changes under you.
@@ -67,11 +76,13 @@ skill that changes under you is a dependency that changes under you.
 | [`improve-ui-plan`](skills/improve-ui-plan/SKILL.md) | Audit an interface and turn verified findings into self-contained improvement plans another agent can execute. |
 | [`react-performance`](skills/react-performance/SKILL.md) | Profile and fix slow rendering, oversized bundles, and wasteful data fetching in a React app. |
 | [`verify-in-browser`](skills/verify-in-browser/SKILL.md) | Verify a web change in a real rendered browser across widths, states, and console and network checks. |
+| [`guard-agent-run`](skills/guard-agent-run/SKILL.md) | Preflight a long, expensive, or autonomous agent run: scope, budget, permissions, and stop conditions before it starts. |
 
 ### Security
 
 | Skill | What it does |
 | --- | --- |
+| [`audit-mcp-server`](skills/audit-mcp-server/SKILL.md) | Audit an MCP server, its tools, and any skills it delivers before connecting it to an agent. |
 | [`secure-code-review`](skills/secure-code-review/SKILL.md) | Review source code for security defects with severity ranking and minimal, safe proof. |
 | [`secure-ui-review`](skills/secure-ui-review/SKILL.md) | Review a user interface for security weaknesses that show up in the browser, forms, and client side behaviour. |
 | [`threat-model`](skills/threat-model/SKILL.md) | Build a practical threat model for a feature or system: assets, boundaries, attackers, abuse cases, and mitigations. |
@@ -109,7 +120,10 @@ guessing.
 `threat-model` before building, `secure-code-review` before merging,
 `react-performance` and `fix-motion-performance` when it feels slow, and
 `verify-in-browser` as the last gate. If a third-party skill enters the
-project at any point, `audit-agent-skill` reads it before it runs.
+project at any point, `audit-agent-skill` reads it before it runs, and
+`audit-mcp-server` does the same for any MCP server or server-delivered
+skill. Before anything runs long, expensive, or unattended,
+`guard-agent-run` sets the budget, scope, and stop conditions.
 
 ## What makes this pack different
 
@@ -120,7 +134,8 @@ project at any point, `audit-agent-skill` reads it before it runs.
   observe: rendered widths, keyboard paths, contrast numbers, console
   errors, before and after evidence. "Looks good" is not a gate.
 - **Security is a lane, not an afterthought.** UI review, code review,
-  threat modelling, and an audit skill for third-party skills themselves,
+  threat modelling, MCP server audits, and an audit skill for
+  third-party skills themselves,
   because a skill pack is code your agent will follow.
 - **Evals and a validator.** Every skill ships should-trigger and
   should-not-trigger cases in `evals/cases.json`. A standard-library

@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.1.0 - 2026-12-29
+
+Weekly market update. Two new skills, 21 total:
+
+- `audit-mcp-server` (security): audit an MCP server, its tools, and any
+  skills it delivers before connecting it, with pinned versions, scope
+  reduction, and a tested approval path.
+- `guard-agent-run` (quality): preflight long, expensive, or unattended
+  agent runs with a written scope fence, budget ceiling, stop
+  conditions, and checkpoints.
+
+Also: pinned `gh skill install` instructions, Kiro and Antigravity
+install paths, router catalog updated, eval cases for the new skills
+(42 total), and the validator now rejects non-standard frontmatter
+fields so every harness parses the same file the same way.
+
 ## 1.0.0 - 2026-12-16
 
 First release. 19 skills across four lanes:
