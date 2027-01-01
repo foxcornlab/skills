@@ -26,7 +26,7 @@ def build(root: Path = ROOT) -> dict:
     skills.sort(key=lambda s: (s["category"], s["name"]))
     return {
         "name": "skills",
-        "version": "1.1.0",
+        "version": "1.2.0",
         "author": "Vineeth Kumar (foxcornlab)",
         "license": "MIT",
         "count": len(skills),

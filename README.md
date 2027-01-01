@@ -10,7 +10,7 @@ and never asks whether anyone can use the page. This pack runs all three
 lanes together, routes the smallest useful set for the task, and makes every
 skill prove its work before it calls anything done.
 
-21 skills. No scripts that phone home, no bulk-loading the whole pack into
+23 skills. No scripts that phone home, no bulk-loading the whole pack into
 context, no vibes without a verification step.
 
 ## Install
@@ -26,8 +26,21 @@ npx skills add foxcornlab/skills --skill polish-ui
 With the GitHub CLI, preview first and pin the release you audited:
 
 ```bash
-gh skill preview foxcornlab/skills skills/polish-ui/SKILL.md@v1.1.0
-gh skill install foxcornlab/skills skills/polish-ui/SKILL.md --pin v1.1.0
+gh skill preview foxcornlab/skills skills/polish-ui/SKILL.md@v1.2.0
+gh skill install foxcornlab/skills skills/polish-ui/SKILL.md --pin v1.2.0
+```
+
+Or install the whole pack as a plugin through the marketplace manifest
+this repo ships, which plugin-aware harnesses read directly:
+
+```bash
+# Claude Code
+/plugin marketplace add foxcornlab/skills
+/plugin install skills@foxcornlab
+
+# Codex
+codex plugin marketplace add foxcornlab/skills
+codex plugin add skills
 ```
 
 Claude Code, as a plugin:
@@ -77,12 +90,14 @@ skill that changes under you is a dependency that changes under you.
 | [`react-performance`](skills/react-performance/SKILL.md) | Profile and fix slow rendering, oversized bundles, and wasteful data fetching in a React app. |
 | [`verify-in-browser`](skills/verify-in-browser/SKILL.md) | Verify a web change in a real rendered browser across widths, states, and console and network checks. |
 | [`guard-agent-run`](skills/guard-agent-run/SKILL.md) | Preflight a long, expensive, or autonomous agent run: scope, budget, permissions, and stop conditions before it starts. |
+| [`audit-agent-experience`](skills/audit-agent-experience/SKILL.md) | Audit how a website reads to AI agents: crawl access, machine-readable content, and discovery files. |
 
 ### Security
 
 | Skill | What it does |
 | --- | --- |
 | [`audit-mcp-server`](skills/audit-mcp-server/SKILL.md) | Audit an MCP server, its tools, and any skills it delivers before connecting it to an agent. |
+| [`review-the-diff`](skills/review-the-diff/SKILL.md) | Security-review only what a change actually changed: the diff, its blast radius, and what it quietly weakened. |
 | [`secure-code-review`](skills/secure-code-review/SKILL.md) | Review source code for security defects with severity ranking and minimal, safe proof. |
 | [`secure-ui-review`](skills/secure-ui-review/SKILL.md) | Review a user interface for security weaknesses that show up in the browser, forms, and client side behaviour. |
 | [`threat-model`](skills/threat-model/SKILL.md) | Build a practical threat model for a feature or system: assets, boundaries, attackers, abuse cases, and mitigations. |
@@ -176,6 +191,17 @@ original writing, a verification step, and eval cases, or it does not merge.
 See [SECURITY.md](SECURITY.md). Short version: no skill here asks an agent
 to exfiltrate data, read credentials, or contact a third-party server, and
 the only shipped scripts read local files offline.
+
+## Provenance
+
+A ranking is not provenance. Install counts and leaderboard places can
+be manufactured, and delisting a bad skill does not remove copies
+already on disk. Treat every skill, including this pack, like a
+dependency: pin the source and revision you reviewed, record an
+integrity hash and the review date, and re-audit on update. The
+`audit-agent-skill` skill walks through exactly that, and this repo's
+validator rejects bundled dependency code inside skill folders, because
+a skill should be instructions you can read, not code you cannot.
 
 ## License
 

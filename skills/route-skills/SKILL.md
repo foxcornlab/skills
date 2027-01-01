@@ -21,7 +21,7 @@ Skip it when one skill is already named or obvious. Routing a one line fix is ov
 - The pack catalog in `catalog.json`, read from disk. This skill works offline. Never fetch a remote catalog, and never guess at skills that are not listed.
 - Known project context: stack, stage, deadline, prior attempts.
 
-The catalog for this pack is fixed. Design: `extract-design-language`, `refine-design-canvas`, `document-design-system`, `polish-ui`, `component-lab`, `product-showcase`, `break-the-ui`. Quality: `fix-accessibility`, `fix-metadata`, `fix-motion-performance`, `react-performance`, `verify-in-browser`, `improve-ui-plan`, `guard-agent-run`. Security: `secure-ui-review`, `secure-code-review`, `threat-model`, `audit-mcp-server`. Meta: `write-a-skill`, `audit-agent-skill`. This router is the entry point, so it does not route to itself.
+The catalog for this pack is fixed. Design: `extract-design-language`, `refine-design-canvas`, `document-design-system`, `polish-ui`, `component-lab`, `product-showcase`, `break-the-ui`. Quality: `fix-accessibility`, `fix-metadata`, `fix-motion-performance`, `react-performance`, `verify-in-browser`, `improve-ui-plan`, `guard-agent-run`, `audit-agent-experience`. Security: `secure-ui-review`, `secure-code-review`, `threat-model`, `audit-mcp-server`, `review-the-diff`. Meta: `write-a-skill`, `audit-agent-skill`. This router is the entry point, so it does not route to itself.
 
 ## Workflow
 

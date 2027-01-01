@@ -253,6 +253,30 @@
       "kind": "should-not-trigger",
       "prompt": "Fix this typo in the README.",
       "expect": "guard-agent-run does not activate"
+    },
+    {
+      "skill": "review-the-diff",
+      "kind": "should-trigger",
+      "prompt": "Review this pull request diff for security regressions before we merge.",
+      "expect": "review-the-diff activates and follows its workflow"
+    },
+    {
+      "skill": "review-the-diff",
+      "kind": "should-not-trigger",
+      "prompt": "Audit our whole codebase for every vulnerability it has ever had.",
+      "expect": "review-the-diff does not activate"
+    },
+    {
+      "skill": "audit-agent-experience",
+      "kind": "should-trigger",
+      "prompt": "Agents keep misquoting our pricing page. Audit how the site reads to AI agents.",
+      "expect": "audit-agent-experience activates and follows its workflow"
+    },
+    {
+      "skill": "audit-agent-experience",
+      "kind": "should-not-trigger",
+      "prompt": "Redesign our homepage hero section.",
+      "expect": "audit-agent-experience does not activate"
     }
   ]
 }

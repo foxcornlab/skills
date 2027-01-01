@@ -29,6 +29,8 @@ Use this before installing any skill you did not write, and again when one updat
 6. Check scope against purpose. Broad permissions, always-on triggers, and acting without asking are red flags for a narrow task. Wider reach needs stronger justification.
 7. Verify licence and attribution. Confirm the licence permits your use, keep required notices, and note apparent copying without credit. No licence means no clear right to use it.
 8. Pin what you audited. Record the exact version or commit hash, and recommend installing that, not a floating latest. An update is a new audit, at least a diff review.
+9. Check the bundle shape. A skill folder should hold instructions and, at most, small scripts you can read. Bundled dependency trees, vendored binaries, or a package manifest shipping code nobody reviewed are findings, not packaging details. So is any frontmatter or heading that orders the agent to run something on install.
+10. Ignore the ranking. Install counts, leaderboard places, and audit badges can all be manufactured or stale. They are discovery aids, never provenance. The only questions that matter: whose code, at which revision, reviewed by whom, on what date.
 
 ## Verification
 
@@ -37,6 +39,8 @@ Use this before installing any skill you did not write, and again when one updat
 - Any instruction aimed at the agent, rather than describing the task, is quoted in the report as evidence.
 - Licence and attribution status are stated plainly, with gaps called out.
 - The version or commit audited is recorded so the verdict can be tied to it.
+- No bundled dependency code or install-time run instructions hide in the folder.
+- A provenance record exists: source, revision, integrity hash, review date, verdict.
 
 ## Output
 

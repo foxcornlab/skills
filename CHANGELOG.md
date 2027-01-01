@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.2.0 - 2027-01-02
+
+Weekly market update. Two new skills, 23 total:
+
+- `review-the-diff` (security): security-review only what a change
+  changed, its blast radius, and what it quietly weakened.
+- `audit-agent-experience` (quality): audit how a website reads to AI
+  agents, from crawl gates to machine-readable discovery files.
+
+Also: provenance hardening after a wave of manufactured skill rankings.
+`audit-agent-skill` now checks bundle shape and ignores rankings, the
+validator rejects bundled dependency code in skill folders, the README
+gains a provenance section and plugin marketplace install commands, and
+eval cases grow to 46.
+
 ## 1.1.0 - 2026-12-29
 
 Weekly market update. Two new skills, 21 total:

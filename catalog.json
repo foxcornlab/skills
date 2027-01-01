@@ -1,9 +1,9 @@
 {
   "name": "skills",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "author": "Vineeth Kumar (foxcornlab)",
   "license": "MIT",
-  "count": 21,
+  "count": 23,
   "skills": [
     {
       "name": "break-the-ui",
@@ -76,6 +76,13 @@
       "path": "skills/write-a-skill/SKILL.md"
     },
     {
+      "name": "audit-agent-experience",
+      "description": "Audit how a website reads to AI agents: crawl access, machine-readable content, and discovery files. Use when agents misread, cannot fetch, or cannot cite a site that looks fine to humans.",
+      "category": "quality",
+      "version": "1.2.0",
+      "path": "skills/audit-agent-experience/SKILL.md"
+    },
+    {
       "name": "fix-accessibility",
       "description": "Audit and fix accessibility defects in a web interface with evidence for each change. Use when a page, component, or flow needs keyboard, screen reader, contrast, or focus fixes.",
       "category": "quality",
@@ -130,6 +137,13 @@
       "category": "security",
       "version": "1.1.0",
       "path": "skills/audit-mcp-server/SKILL.md"
+    },
+    {
+      "name": "review-the-diff",
+      "description": "Security-review only what a change actually changed: the diff, its blast radius, and what it quietly weakened. Use when reviewing a pull request, commit, or patch for security regressions.",
+      "category": "security",
+      "version": "1.2.0",
+      "path": "skills/review-the-diff/SKILL.md"
     },
     {
       "name": "secure-code-review",

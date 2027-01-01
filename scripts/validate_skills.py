@@ -88,6 +88,12 @@ def validate(root: Path = ROOT) -> list[str]:
         if extra:
             errors.append(f"{rel}: non-standard frontmatter fields {sorted(extra)}")
 
+        # A skill folder is instructions, not a shipped dependency tree.
+        for bundled in ("node_modules", "package.json", "package-lock.json",
+                        "yarn.lock", "pnpm-lock.yaml"):
+            if (path.parent / bundled).exists():
+                errors.append(f"{rel}: bundled {bundled} ships unreviewed code")
+
         desc = fm.get("description", "")
         if not (60 <= len(desc) <= 320):
             errors.append(f"{rel}: description length {len(desc)} outside 60-320")
